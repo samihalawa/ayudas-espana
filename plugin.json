@@ -87,9 +87,257 @@
       "publication": {
         "release_notes": "Improved Spanish and English discovery, first-use prompts and sourced result guidance across Spain utilities. No new data access, payment features or background monitoring.",
         "translations": {
+          "am": {
+            "subtitle": "የስፔን የሕዝብ ድጎማ እና እርዳታ",
+            "description": "በስፔን (España) ለንግድዎ፣ ለማኅበርዎ ወይም ለምርምር ፕሮጀክትዎ የሕዝብ የገንዘብ ድጋፍ ዕድሎችን ያግኙ። BDNS-ን በርዕስ ይፈልጉ እና የተመለሱ ጥሪዎችን፣ የታተሙ የተጠቃሚ ምድቦችን፣ ቀኖችን እና ኦፊሴላዊ አገናኞችን በአንድ ምንጭ የተደገፈ መልስ ውስጥ ያነጻጽሩ። በገጽ እስከ አምስት መዝገቦችን ይገምግሙ እና ጠቃሚ ሲሆን ይቀጥሉ። ከማመልከትዎ በፊት ወቅታዊውን ጥሪ እና ደንቦቹን ያረጋግጡ፤ የተዘረዘረ መዝገብ ታሪካዊ ወይም ቀጥተኛ ሽልማት ሊሆን ይችላል። አገናኙ የሕዝብ መዝገቦችን ይፈልጋል፤ ማመልከቻዎችን አያስገባም ወይም የገንዘብ ድጋፍን አያረጋግጥም።"
+          },
+          "ar": {
+            "subtitle": "منح وإعانات عامة في إسبانيا",
+            "description": "اعثر على فرص التمويل العام في إسبانيا (España) لشركتك أو جمعيتك أو مشروعك البحثي. ابحث في BDNS حسب الموضوع وقارن الدعوات المسترجعة وفئات المستفيدين المنشورة والتواريخ والروابط الرسمية في إجابة واحدة موثقة بالمصادر. راجع حتى خمسة سجلات لكل صفحة وتابع عند الحاجة. تحقق من الدعوة الحالية وقواعدها قبل التقديم: فقد يكون السجل المدرج تاريخيًا أو منحة مباشرة. يبحث الموصّل في السجلات العامة فقط؛ ولا يقدم طلبات أو يضمن التمويل."
+          },
+          "bg-BG": {
+            "subtitle": "Грантове и субсидии в Испания",
+            "description": "Намерете възможности за публично финансиране в Испания (España) за вашия бизнес, сдружение или изследователски проект. Търсете в BDNS по тема и сравнете върнатите покани, публикуваните категории бенефициенти, датите и официалните връзки в един отговор с цитирани източници. Преглеждайте до пет записа на страница и продължете при необходимост. Проверете актуалната покана и правилата ѝ преди кандидатстване: посоченият запис може да е исторически или пряко отпускане. Конекторът търси в публични регистри; не подава заявления и не гарантира финансиране."
+          },
+          "bn-BD": {
+            "subtitle": "স্পেনের অনুদান ও ভর্তুকি",
+            "description": "আপনার ব্যবসা, সংস্থা বা গবেষণা প্রকল্পের জন্য স্পেনে (España) সরকারি অর্থায়নের সুযোগ খুঁজুন। বিষয় অনুযায়ী BDNS-এ অনুসন্ধান করুন এবং প্রাপ্ত আহ্বান, প্রকাশিত সুবিধাভোগীর ধরন, তারিখ ও সরকারি লিঙ্কগুলো একটি উৎসসমর্থিত উত্তরে তুলনা করুন। প্রতি পৃষ্ঠায় সর্বোচ্চ পাঁচটি রেকর্ড পর্যালোচনা করুন এবং প্রয়োজনে চালিয়ে যান। আবেদনের আগে বর্তমান আহ্বান ও এর নিয়মাবলি যাচাই করুন: তালিকাভুক্ত কোনো রেকর্ড ঐতিহাসিক বা সরাসরি বরাদ্দ হতে পারে। এই কানেক্টরটি কেবল সরকারি রেকর্ড অনুসন্ধান করে; এটি আবেদন জমা দেয় না বা অর্থায়নের নিশ্চয়তা দেয় না।"
+          },
+          "bs-BA": {
+            "subtitle": "Grantovi i subvencije Španije",
+            "description": "Pronađite mogućnosti javnog finansiranja u Španiji (España) za vaše poslovanje, udruženje ili istraživački projekat. Pretražite BDNS po temi i uporedite pronađene pozive, objavljene kategorije korisnika, datume i zvanične linkove u jednom odgovoru potkrijepljenom izvorima. Pregledajte do pet zapisa po stranici i nastavite kada je korisno. Prije prijave provjerite aktuelni poziv i njegova pravila: navedeni zapis može biti historijski ili direktna dodjela. Konektor pretražuje javne registre; ne podnosi prijave niti garantuje finansiranje."
+          },
+          "ca-ES": {
+            "subtitle": "Ajuts i subvencions d'Espanya",
+            "description": "Troba oportunitats de finançament públic a Espanya per a la teva empresa, associació o projecte de recerca. Cerca a la BDNS per tema i compara les convocatòries obtingudes, les categories de beneficiaris publicades, les dates i els enllaços oficials en una resposta amb fonts. Revisa fins a cinc registres per pàgina i continua quan sigui útil. Comprova la convocatòria vigent i les seves bases abans de sol·licitar-la: un registre llistat pot ser històric o una concessió directa. El connector consulta registres públics; no presenta sol·licituds ni garanteix finançament."
+          },
+          "cs-CZ": {
+            "subtitle": "Granty a dotace ve Španělsku",
+            "description": "Najděte příležitosti veřejného financování ve Španělsku (España) pro svůj podnik, spolek nebo výzkumný projekt. Vyhledávejte v BDNS podle tématu a porovnejte vrácené výzvy, zveřejněné kategorie příjemců, termíny a oficiální odkazy v jedné odpovědi podložené zdroji. Projděte až pět záznamů na stránku a podle potřeby pokračujte. Před podáním žádosti si ověřte aktuální výzvu a její pravidla: uvedený záznam může být historický nebo může jít o přímé přidělení. Konektor vyhledává ve veřejných záznamech; nepodává žádosti ani nezaručuje financování."
+          },
+          "da-DK": {
+            "subtitle": "Tilskud og støtte i Spanien",
+            "description": "Find offentlige finansieringsmuligheder i Spanien (España) til din virksomhed, forening eller dit forskningsprojekt. Søg i BDNS efter emne, og sammenlign de returnerede opslag, offentliggjorte modtagerkategorier, datoer og officielle links i ét kildebelagt svar. Gennemgå op til fem poster pr. side, og fortsæt efter behov. Tjek det aktuelle opslag og dets regler, før du ansøger: en registreret post kan være historisk eller en direkte tildeling. Connectoren søger i offentlige registre; den indsender ikke ansøgninger og garanterer ikke støtte."
+          },
+          "de-DE": {
+            "subtitle": "Zuschüsse & Hilfen in Spanien",
+            "description": "Finden Sie öffentliche Fördermöglichkeiten in Spanien (España) für Ihr Unternehmen, Ihren Verein oder Ihr Forschungsprojekt. Durchsuchen Sie die BDNS nach Themen und vergleichen Sie die gefundenen Ausschreibungen, veröffentlichte Begünstigtenkategorien, Fristen und offizielle Links in einer quellenbasierten Antwort. Prüfen Sie bis zu fünf Einträge pro Seite und fahren Sie bei Bedarf fort. Prüfen Sie vor einer Antragstellung die aktuelle Ausschreibung und ihre Richtlinien: Ein aufgeführter Eintrag kann historisch oder eine Direktvergabe sein. Der Connector durchsucht öffentliche Register; er reicht keine Anträge ein und garantiert keine Förderung."
+          },
+          "el-GR": {
+            "subtitle": "Επιχορηγήσεις στην Ισπανία",
+            "description": "Βρείτε ευκαιρίες δημόσιας χρηματοδότησης στην Ισπανία (España) για την επιχείρηση, τον σύλλογο ή το ερευνητικό σας έργο. Αναζητήστε στη BDNS ανά θέμα και συγκρίνετε τις προκηρύξεις που επιστρέφονται, τις δημοσιευμένες κατηγορίες δικαιούχων, τις ημερομηνίες και τους επίσημους συνδέσμους σε μία τεκμηριωμένη απάντηση. Ελέγξτε έως πέντε εγγραφές ανά σελίδα και συνεχίστε όταν χρειάζεται. Επαληθεύστε την τρέχουσα προκήρυξη και τους όρους της πριν υποβάλετε αίτηση: μια καταχωρισμένη εγγραφή μπορεί να είναι ιστορική ή απευθείας ανάθεση. Ο σύνδεσμος αναζητά σε δημόσια αρχεία· δεν υποβάλλει αιτήσεις ούτε εγγυάται χρηματοδότηση."
+          },
+          "es-419": {
+            "subtitle": "Ayudas y subsidios en España",
+            "description": "Encuentra oportunidades de financiamiento público en España para tu empresa, asociación o proyecto de investigación. Busca en BDNS por tema y compara las convocatorias obtenidas, categorías de beneficiarios publicadas, fechas y enlaces oficiales en una respuesta respaldada por fuentes. Revisa hasta cinco registros por página y continúa cuando sea útil. Verifica la convocatoria vigente y sus bases antes de postular: un registro listado puede ser histórico o una concesión directa. El conector consulta registros públicos; no presenta solicitudes ni garantiza financiamiento."
+          },
           "es-ES": {
             "subtitle": "Ayudas públicas de España",
             "description": "Busca ayudas, subvenciones y financiación pública en España para empresas, autónomos, asociaciones y proyectos de investigación. Consulta BDNS por tema y compara beneficiarios, fechas publicadas y enlaces oficiales, con hasta cinco registros por página y continuación. Contrasta la convocatoria y sus bases antes de solicitarla: puede ser histórica o de concesión directa. El conector consulta registros públicos; no presenta solicitudes ni garantiza financiación."
+          },
+          "et-EE": {
+            "subtitle": "Toetused ja abid Hispaanias",
+            "description": "Leia Hispaanias (España) avaliku rahastuse võimalusi oma ettevõttele, ühingule või teadusprojektile. Otsi BDNS-ist teema järgi ning võrdle leitud konkursse, avaldatud abisaajate kategooriaid, kuupäevi ja ametlikke linke ühes allikatega vastuses. Vaata üle kuni viis kirjet lehel ja jätka vajadusel. Enne taotlemist kontrolli kehtivat vooru ja selle tingimusi: loetletud kirje võib olla ajalooline või otsetoetus. Konnektor otsib avalikest registritest; see ei esita taotlusi ega garanteeri rahastust."
+          },
+          "fi-FI": {
+            "subtitle": "Espanjan avustukset ja tuet",
+            "description": "Löydä julkisia rahoitusmahdollisuuksia Espanjassa (España) yrityksellesi, yhdistyksellesi tai tutkimushankkeellesi. Hae BDNS-tietokannasta aiheen mukaan ja vertaile löydettyjä hakuja, julkaistuja tuensaajaryhmiä, päivämääriä ja virallisia linkkejä yhdessä lähdeviitteellisessä vastauksessa. Tarkastele enintään viittä tietuetta sivulla ja jatka tarvittaessa. Tarkista ajankohtainen haku ja sen säännöt ennen hakemista: listattu tietue voi olla historiallinen tai suora myöntö. Yhdistin hakee julkisista rekistereistä; se ei lähetä hakemuksia eikä takaa rahoitusta."
+          },
+          "fr-CA": {
+            "subtitle": "Aides publiques en Espagne",
+            "description": "Trouvez des occasions de financement public en Espagne (España) pour votre entreprise, votre association ou votre projet de recherche. Interrogez la BDNS par thème et comparez les appels retournés, les catégories de bénéficiaires publiées, les dates et les liens officiels dans une réponse appuyée par des sources. Examinez jusqu'à cinq dossiers par page et poursuivez au besoin. Vérifiez l'appel en vigueur et ses règles avant de postuler : un dossier répertorié peut être historique ou constituer une attribution directe. Le connecteur consulte des registres publics; il ne soumet aucune demande et ne garantit pas le financement."
+          },
+          "fr-FR": {
+            "subtitle": "Subventions & aides en Espagne",
+            "description": "Trouvez des opportunités de financement public en Espagne (España) pour votre entreprise, association ou projet de recherche. Recherchez dans la BDNS par thème et comparez les appels obtenus, les catégories de bénéficiaires publiées, les dates et les liens officiels dans une réponse sourcée. Consultez jusqu'à cinq enregistrements par page et poursuivez si utile. Vérifiez l'appel en cours et ses modalités avant de postuler : un enregistrement listé peut être historique ou résulter d'une attribution directe. Le connecteur interroge des registres publics ; il ne dépose pas de dossier et ne garantit aucun financement."
+          },
+          "gu-IN": {
+            "subtitle": "સ્પેન ગ્રાન્ટ અને સબસિડી",
+            "description": "તમારા વ્યવસાય, સંસ્થા અથવા સંશોધન પ્રોજેક્ટ માટે સ્પેન (España) માં જાહેર ભંડોળની તકો શોધો. વિષય પ્રમાણે BDNS માં શોધો અને મળેલી જાહેરાતો, પ્રકાશિત લાભાર્થી શ્રેણીઓ, તારીખો અને સત્તાવાર લિંક્સની એક સ્રોત-આધારિત જવાબમાં તુલના કરો. દરેક પૃષ્ઠ પર વધુમાં વધુ પાંચ રેકોર્ડ જુઓ અને જરૂર મુજબ આગળ વધો. અરજી કરતાં પહેલાં હાલની જાહેરાત અને તેના નિયમો તપાસો: સૂચિબદ્ધ રેકોર્ડ ઐતિહાસિક અથવા સીધી ફાળવણી હોઈ શકે છે. આ કનેક્ટર જાહેર રેકોર્ડ્સ શોધે છે; તે અરજીઓ સબમિટ કરતું નથી કે ભંડોળની ખાતરી આપતું નથી."
+          },
+          "hi-IN": {
+            "subtitle": "स्पेन अनुदान और सब्सिडी",
+            "description": "अपने व्यवसाय, संस्था या शोध परियोजना के लिए स्पेन (España) में सार्वजनिक वित्तपोषण के अवसर खोजें। विषय के अनुसार BDNS में खोजें और प्राप्त कॉल, प्रकाशित लाभार्थी श्रेणियां, तिथियां और आधिकारिक लिंक एक स्रोत-आधारित उत्तर में तुलना करें। प्रति पृष्ठ अधिकतम पांच रिकॉर्ड देखें और आवश्यकतानुसार आगे बढ़ें। आवेदन करने से पहले वर्तमान कॉल और उसके नियम अवश्य जांच लें: सूचीबद्ध रिकॉर्ड ऐतिहासिक या प्रत्यक्ष आवंटन हो सकता है। यह कनेक्टर केवल सार्वजनिक रिकॉर्ड खोजता है; यह आवेदन जमा नहीं करता और न ही वित्तपोषण की गारंटी देता है।"
+          },
+          "hr-HR": {
+            "subtitle": "Državne potpore u Španjolskoj",
+            "description": "Pronađite mogućnosti javnog financiranja u Španjolskoj (España) za svoju tvrtku, udrugu ili istraživački projekt. Pretražite BDNS prema temi i usporedite pronađene pozive, objavljene kategorije korisnika, datume i službene poveznice u jednom odgovoru potkrijepljenom izvorima. Pregledajte do pet zapisa po stranici i nastavite kada je korisno. Prije prijave provjerite aktualni poziv i njegova pravila: navedeni zapis može biti povijesni ili izravna dodjela. Konektor pretražuje javne registre; ne podnosi prijave niti jamči financiranje."
+          },
+          "hu-HU": {
+            "subtitle": "Spanyolországi támogatások",
+            "description": "Keressen állami finanszírozási lehetőségeket Spanyolországban (España) vállalkozása, egyesülete vagy kutatási projektje számára. Kereshet a BDNS-ben téma szerint, és egyetlen forrásolt válaszban hasonlíthatja össze a talált kiírásokat, a közzétett kedvezményezetti kategóriákat, a dátumokat és a hivatalos linkeket. Oldalanként legfeljebb öt rekordot tekinthet át, és szükség esetén folytathatja. Jelentkezés előtt ellenőrizze az aktuális felhívást és annak szabályait: a listázott rekord lehet korábbi vagy közvetlen odaítélés. A csatlakozó nyilvános nyilvántartásokban keres; nem nyújt be pályázatokat és nem garantál finanszírozást."
+          },
+          "hy-AM": {
+            "subtitle": "Իսպանիայի դրամաշնորհներ",
+            "description": "Գտեք պետական ֆինանսավորման հնարավորություններ Իսպանիայում (España) ձեր բիզնեսի, ասոցիացիայի կամ հետազոտական ծրագրի համար։ Որոնեք BDNS-ում ըստ թեմայի և համեմատեք ստացված հայտերը, հրապարակված շահառուների խմբերը, ժամկետները և պաշտոնական հղումները մեկ աղբյուրահեն պատասխանում։ Դիտեք էջում մինչև հինգ գրառում և անհրաժեշտության դեպքում շարունակեք։ Դիմելուց առաջ ստուգեք ընթացիկ մրցույթը և դրա կանոնները․ նշված գրառումը կարող է լինել պատմական կամ ուղղակի տրամադրում։ Կոնեկտորը որոնում է միայն հանրային գրառումներում․ այն հայտեր չի ներկայացնում և ֆինանսավորում չի երաշխավորում։"
+          },
+          "id-ID": {
+            "subtitle": "Hibah & Subsidi di Spanyol",
+            "description": "Temukan peluang pendanaan publik di Spanyol (España) untuk bisnis, asosiasi, atau proyek penelitian Anda. Cari di BDNS berdasarkan topik dan bandingkan panggilan yang ditemukan, kategori penerima yang dipublikasikan, tenggat waktu, serta tautan resmi dalam satu jawaban bersumber. Tinjau hingga lima data per halaman dan lanjutkan bila diperlukan. Periksa panggilan terkini beserta ketentuannya sebelum mendaftar: data yang tercantum dapat bersifat historis atau pemberian langsung. Konektor ini hanya mencari catatan publik; tidak mengajukan permohonan ataupun menjamin pendanaan."
+          },
+          "is-IS": {
+            "subtitle": "Opinberir styrkir á Spáni",
+            "description": "Finndu tækifæri til opinberrar fjármögnunar á Spáni (España) fyrir fyrirtæki þitt, félag eða rannsóknarverkefni. Leitaðu í BDNS eftir efni og berðu saman þær auglýsingar sem finnast, birta flokka styrkþega, dagsetningar og opinbera tengla í einu heimildastuðlaðu svari. Skoðaðu allt að fimm færslur á hverri síðu og haltu áfram þegar gagnlegt er. Athugaðu núgildandi auglýsingu og reglur hennar áður en sótt er um: skráð færsla getur verið söguleg eða bein úthlutun. Tengið leitar í opinberum skrám; það sendir ekki inn umsóknir né ábyrgist fjármögnun."
+          },
+          "it-IT": {
+            "subtitle": "Bandi e sussidi in Spagna",
+            "description": "Trova opportunità di finanziamento pubblico in Spagna (España) per la tua impresa, associazione o progetto di ricerca. Cerca in BDNS per argomento e confronta i bandi restituiti, le categorie di beneficiari pubblicate, le date e i link ufficiali in un'unica risposta supportata dalle fonti. Esamina fino a cinque record per pagina e prosegui quando utile. Verifica il bando vigente e le relative regole prima di fare domanda: un record elencato può essere storico o un'assegnazione diretta. Il connettore consulta registri pubblici; non presenta domande né garantisce finanziamenti."
+          },
+          "ja-JP": {
+            "subtitle": "スペインの助成金・補助金検索",
+            "description": "スペイン（España）で事業、団体、または研究プロジェクト向けの公的資金支援の機会を検索できます。BDNS をテーマ別に検索し、取得された公募、公表された対象者区分、締切・日付、公式リンクを出典付きの1つの回答で比較できます。1ページあたり最大5件まで確認し、必要に応じて続きを検索できます。申請前には現行の公募内容と規定をご確認ください。掲載レコードは過去の案件や直接交付の場合があります。このコネクタは公開記録を検索するものであり、申請の提出や資金交付を保証するものではありません。"
+          },
+          "ka-GE": {
+            "subtitle": "ესპანეთის გრანტები და სუბსიდია",
+            "description": "იპოვეთ საჯარო დაფინანსების შესაძლებლობები ესპანეთში (España) თქვენი ბიზნესისთვის, ასოციაციისთვის ან კვლევითი პროექტისთვის. მოძებნეთ BDNS-ში თემის მიხედვით და შეადარეთ დაბრუნებული კონკურსები, გამოქვეყნებული ბენეფიციართა კატეგორიები, ვადები და ოფიციალური ბმულები ერთ წყაროებზე დაფუძნებულ პასუხში. განიხილეთ გვერდზე ხუთამდე ჩანაწერი და საჭიროებისას გააგრძელეთ. განაცხადის შეტანამდე შეამოწმეთ მოქმედი კონკურსი და მისი წესები: მითითებული ჩანაწერი შეიძლება იყოს ისტორიული ან პირდაპირი მინიჭება. კონექტორი ეძებს მხოლოდ საჯარო ჩანაწერებში; ის არ აგზავნის განაცხადებს და არ იძლევა დაფინანსების გარანტიას."
+          },
+          "kk": {
+            "subtitle": "Испания гранттары мен субсидия",
+            "description": "Испанияда (España) бизнесіңіз, қауымдастығыңыз немесе зерттеу жобаңыз үшін мемлекеттік қаржыландыру мүмкіндіктерін табыңыз. BDNS жүйесінен тақырып бойынша іздеп, табылған байқауларды, жарияланған алушы санаттарын, мерзімдерді және ресми сілтемелерді дереккөзге негізделген бір жауапта салыстырыңыз. Әр бетте беске дейін жазбаны қарап, қажет кезде жалғастырыңыз. Өтінім берер алдында қолданыстағы байқауды және оның талаптарын тексеріңіз: көрсетілген жазба мұрағаттық немесе тікелей тағайындау болуы мүмкін. Қосқыш ашық тізілімдерді іздейді; өтінім тапсырмайды және қаржыландыруға кепілдік бермейді."
+          },
+          "kn-IN": {
+            "subtitle": "ಸ್ಪೇನ್ ಅನುದಾನ ಮತ್ತು ಸಬ್ಸಿಡಿಗಳು",
+            "description": "ನಿಮ್ಮ ವ್ಯವಹಾರ, ಸಂಘ ಅಥವಾ ಸಂಶೋಧನಾ ಯೋಜನೆಗಾಗಿ ಸ್ಪೇನ್ (España) ನಲ್ಲಿ ಸಾರ್ವಜನಿಕ ಹಣಕಾಸು ಅವಕಾಶಗಳನ್ನು ಹುಡುಕಿ. ವಿಷಯದ ಪ್ರಕಾರ BDNS ಅನ್ನು ಹುಡುಕಿ ಮತ್ತು ಲಭ್ಯವಾದ ಕರೆಗಳು, ಪ್ರಕಟಿತ ಫಲಾನುಭವಿ ವರ್ಗಗಳು, ದಿನಾಂಕಗಳು ಮತ್ತು ಅಧಿಕೃತ ಲಿಂಕ್‌ಗಳನ್ನು ಒಂದೇ ಮೂಲ-ಆಧಾರಿತ ಉತ್ತರದಲ್ಲಿ ಹೋಲಿಸಿ. ಪ್ರತಿ ಪುಟಕ್ಕೆ ಗರಿಷ್ಠ ಐದು ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಉಪಯುಕ್ತವಾದಾಗ ಮುಂದುವರಿಸಿ. ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಪ್ರಸ್ತುತ ಕರೆ ಮತ್ತು ಅದರ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ: ಪಟ್ಟಿ ಮಾಡಿದ ದಾಖಲೆಯು ಹಳೆಯದಾಗಿರಬಹುದು లేదా ನೇರ ಅನುದಾನವಾಗಿರಬಹುದು. ಈ ಕನೆಕ್ಟರ್ ಸಾರ್ವಜನಿಕ ದಾಖಲೆಗಳನ್ನು ಮಾತ್ರ ಹುಡುಕುತ್ತದೆ; ಇದು ಅರ್ಜಿಗಳನ್ನು ಸಲ್ಲಿಸುವುದಿಲ್ಲ ಅಥವಾ ಹಣಕಾಸಿನ ಭರವಸೆ ನೀಡುವುದಿಲ್ಲ."
+          },
+          "ko-KR": {
+            "subtitle": "스페인 보조금 및 지원금 검색",
+            "description": "사업체, 협회 또는 연구 프로젝트를 위한 스페인(España)의 공공 자금 지원 기회를 찾아보세요. 주제별로 BDNS를 검색하고, 반환된 공고, 게시된 수혜 대상 분류, 마감일 및 공식 링크를 출처 기반의 단일 답변으로 비교할 수 있습니다. 페이지당 최대 5건의 기록을 검토하고 필요할 때 계속 탐색하세요. 신청 전에 현행 공고와 규정을 반드시 확인하시기 바랍니다. 목록의 기록은 과거 공고이거나 직접 지원 건일 수 있습니다. 이 커넥터는 공개 기록을 검색하며, 신청서를 제출하거나 자금 지원을 보장하지 않습니다."
+          },
+          "lt-LT": {
+            "subtitle": "Ispanijos dotacijos ir parama",
+            "description": "Raskite viešojo finansavimo galimybių Ispanijoje (España) savo verslui, asociacijai ar mokslinių tyrimų projektui. Ieškokite BDNS pagal temą ir viename šaltiniais pagrįstame atsakyme palyginkite rastus kvietimus, paskelbtas gavėjų kategorijas, datas bei oficialias nuorodas. Peržiūrėkite iki penkių įrašų puslapyje ir tęskite, kai naudinga. Prieš teikdami paraišką patikrinkite galiojantį kvietimą ir jo taisykles: nurodytas įrašas gali būti istorinis arba tiesioginis skyrimas. Jungtis ieško viešuose registruose; ji neteikia paraiškų ir negarantuoja finansavimo."
+          },
+          "lv-LV": {
+            "subtitle": "Spānijas granti un subsīdijas",
+            "description": "Atrodiet publiskā finansējuma iespējas Spānijā (España) savam uzņēmumam, biedrībai vai pētniecības projektam. Meklējiet BDNS pēc tēmas un vienā ar avotiem pamatotā atbildē salīdziniet atrastos uzsaukumus, publicētās saņēmēju kategorijas, datumus un oficiālās saites. Pārskatiet līdz pieciem ierakstiem lapā un turpiniet, kad nepieciešams. Pirms pieteikšanās pārbaudiet aktuālo uzsaukumu un tā noteikumus: norādītais ieraksts var būt vēsturisks vai tiešs piešķīrums. Savienotājs pārmeklē publiskos reģistrus; tas neiesniedz pieteikumus un negarantē finansējumu."
+          },
+          "mk-MK": {
+            "subtitle": "Грантови и субвенции Шпанија",
+            "description": "Најдете можности за јавно финансирање во Шпанија (España) за вашиот бизнис, здружение или истражувачки проект. Пребарувајте во BDNS по тема и споредете ги вратените повици, објавените категории на корисници, датумите и официјалните врски во еден одговор поткрепен со извори. Прегледајте до пет записи по страница и продолжете кога е корисно. Проверете го тековниот повик и неговите правила пред да аплицирате: наведениот запис може да биде историски или директна доделба. Конекторот пребарува јавни регистри; не поднесува апликации и не гарантира финансирање."
+          },
+          "ml-IN": {
+            "subtitle": "സ്പെയിൻ ഗ്രാന്റ് & സബ്സിഡി",
+            "description": "നിങ്ങളുടെ ബിസിനസ്സിനോ സംഘടനയ്ക്കോ ഗവേഷണ പ്രോജക്റ്റിനോ വേണ്ടി സ്പെയിനിലെ (España) പൊതു ഫണ്ടിംഗ് അവസരങ്ങൾ കണ്ടെത്തുക. വിഷയമനുസരിച്ച് BDNS-ൽ തിരഞ്ഞ് ലഭിച്ച കോളുകൾ, പ്രസിദ്ധീകരിച്ച ഗുണഭോക്തൃ വിഭാഗങ്ങൾ, തീയതികൾ, ഔദ്യോഗിക ലിങ്കുകൾ എന്നിവ സ്രോതസ്സുകളോടെയുള്ള ഒരൊറ്റ ഉത്തരത്തിൽ താരതമ്യം ചെയ്യുക. ഒരു പേജിൽ അഞ്ച് രേഖകൾ വരെ പരിശോധിച്ച് ആവശ്യമുള്ളപ്പോൾ തുടരുക. അപേക്ഷിക്കുന്നതിന് മുമ്പ് നിലവിലെ കോളും അതിന്റെ നിയമങ്ങളും പരിശോധിക്കുക: പട്ടികയിലുള്ള രേഖ പഴയതോ നേരിട്ടുള്ള അനുവദനമോ ആകാം. ഈ കണക്ടർ പൊതു രേഖകൾ തിരയുന്നു; ഇത് അപേക്ഷകൾ സമർപ്പിക്കുകയോ ഫണ്ടിംഗ് ഉറപ്പുനൽകുകയോ ചെയ്യുന്നില്ല."
+          },
+          "mn-MN": {
+            "subtitle": "Испанийн тэтгэлэг ба татаас",
+            "description": "Бизнес, холбоо эсвэл судалгааны төсөлдөө зориулан Испани (España) дахь улсын санхүүжилтийн боломжуудыг олоорой. Сэдвээр BDNS-ээс хайлт хийж, буцаагдсан зарлал, нийтлэгдсэн хүлээн авагчийн ангилал, хугацаа болон албан ёсны холбоосыг эх сурвалжтай нэг хариултад харьцуулна уу. Хуудас бүрт тав хүртэлх бүртгэлийг шалгаж, шаардлагатай бол үргэлжлүүлнэ үү. Өргөдөл гаргахаасаа өмнө одоогийн зарлал болон журмыг нь нягтална уу: жагсаасан бүртгэл нь өмнөх үеийн эсвэл шууд олголт байж болно. Холбогч нь нийтийн бүртгэлээс хайлт хийдэг; өргөдөл илгээхгүй бөгөөд санхүүжилтийг баталгаажуулахгүй."
+          },
+          "mr-IN": {
+            "subtitle": "स्पेन अनुदान व सबसिडी",
+            "description": "तुमच्या व्यवसाय, संस्था किंवा संशोधन प्रकल्पासाठी स्पेन (España) मधील सार्वजनिक निधीच्या संधी शोधा. विषयानुसार BDNS मध्ये शोधा आणि प्राप्त झालेल्या जाहिराती, प्रकाशित लाभार्थी श्रेणी, तारखा आणि अधिकृत दुवे एका स्रोत-आधारित उत्तरात तुलना करा. प्रति पृष्ठ कमाल पाच नोंदी तपासा आणि उपयुक्त असल्यास पुढे सुरू ठेवा. अर्ज करण्यापूर्वी सध्याची जाहिरात आणि तिचे नियम तपासा: सूचीबद्ध केलेली नोंद ऐतिहासिक किंवा थेट मंजुरी असू शकते. हा कनेक्टर सार्वजनिक नोंदी शोधतो; तो अर्ज सादर करत नाही किंवा निधीची हमी देत नाही."
+          },
+          "ms-MY": {
+            "subtitle": "Geran dan subsidi di Sepanyol",
+            "description": "Cari peluang pembiayaan awam di Sepanyol (España) untuk perniagaan, persatuan atau projek penyelidikan anda. Cari dalam BDNS mengikut topik dan bandingkan panggilan yang dipulangkan, kategori penerima yang diterbitkan, tarikh serta pautan rasmi dalam satu jawapan bersumber. Semak sehingga lima rekod bagi setiap halaman dan teruskan apabila berguna. Semak panggilan semasa dan peraturannya sebelum memohon: rekod yang disenaraikan mungkin bersifat sejarah atau penganugerahan terus. Penyambung ini mencari rekod awam; ia tidak menghantar permohonan atau menjamin pembiayaan."
+          },
+          "my-MM": {
+            "subtitle": "စပိန်ထောက်ပံ့ငွေနှင့် အကူအညီ",
+            "description": "သင့်လုပ်ငန်း၊ အသင်းအဖွဲ့ သို့မဟုတ် သုတေသနစီမံကိန်းအတွက် စပိန်နိုင်ငံ (España) ရှိ ပြည်သူ့ရန်ပုံငွေ အခွင့်အလမ်းများကို ရှာဖွေပါ။ ခေါင်းစဉ်အလိုက် BDNS တွင် ရှာဖွေပြီး ရရှိလာသော ခေါ်ယူမှုများ၊ ထုတ်ပြန်ထားသော အကျိုးခံစားခွင့်ရှိသူ အမျိုးအစားများ၊ ရက်စွဲများနှင့် တရားဝင်လင့်ခ်များကို အရင်းအမြစ်အခြေခံ အဖြေတစ်ခုတည်းတွင် နှိုင်းယှဉ်ပါ။ တစ်မျက်နှာလျှင် မှတ်တမ်းငါးခုအထိ စစ်ဆေးပြီး လိုအပ်သည့်အခါ ဆက်လက်ရှာဖွေပါ။ လျှောက်ထားခြင်းမပြုမီ လက်ရှိခေါ်ယူမှုနှင့် စည်းမျဉ်းများကို စစ်ဆေးပါ- စာရင်းဝင်မှတ်တမ်းတစ်ခုသည် ယခင်မှတ်တမ်း သို့မဟုတ် တိုက်ရိုက်ပေးအပ်မှု ဖြစ်နိုင်သည်။ ဤချိတ်ဆက်ကိရိယာသည် အများပြည်သူဆိုင်ရာ မှတ်တမ်းများကိုသာ ရှာဖွေပေးပြီး လျှောက်လွှာတင်သွင်းခြင်း သို့မဟုတ် ရန်ပုံငွေရရှိရန် အာမခံခြင်း မပြုလုပ်ပါ။"
+          },
+          "nb-NO": {
+            "subtitle": "Tilskudd og støtte i Spania",
+            "description": "Finn offentlige finansieringsmuligheter i Spania (España) for din bedrift, forening eller ditt forskningsprosjekt. Søk i BDNS etter tema og sammenlign returnerte utlysninger, publiserte mottakerkategorier, datoer og offisielle lenker i ett kildebelagt svar. Gå gjennom opptil fem oppføringer per side og fortsett ved behov. Sjekk gjeldende utlysning og reglene for den før du søker: en oppført post kan være historisk eller en direkte tildeling. Koblingen søker i offentlige registre; den sender ikke inn søknader og garanterer ikke finansiering."
+          },
+          "nl-NL": {
+            "subtitle": "Subsidies & steun in Spanje",
+            "description": "Vind publieke financieringsmogelijkheden in Spanje (España) voor uw bedrijf, vereniging of onderzoeksproject. Zoek in BDNS op onderwerp en vergelijk de gevonden oproepen, gepubliceerde categorieën begunstigden, data en officiële links in één brononderbouwd antwoord. Bekijk tot vijf records per pagina en ga verder wanneer dat nuttig is. Controleer de actuele oproep en de regels ervan vóór u een aanvraag indient: een vermeld record kan historisch zijn of een directe toekenning betreffen. De connector doorzoekt openbare registers; hij dient geen aanvragen in en garandeert geen financiering."
+          },
+          "pa": {
+            "subtitle": "ਸਪੇਨ ਗ੍ਰਾਂਟਾਂ ਅਤੇ ਸਬਸਿਡੀਆਂ",
+            "description": "ਆਪਣੇ ਕਾਰੋਬਾਰ, ਸੰਸਥਾ ਜਾਂ ਖੋਜ ਪ੍ਰੋਜੈਕਟ ਲਈ ਸਪੇਨ (España) ਵਿੱਚ ਜਨਤਕ ਫੰਡਿੰਗ ਦੇ ਮੌਕੇ ਲੱਭੋ। ਵਿਸ਼ੇ ਅਨੁਸਾਰ BDNS ਵਿੱਚ ਖੋਜ ਕਰੋ ਅਤੇ ਪ੍ਰਾਪਤ ਕਾਲਾਂ, ਪ੍ਰਕਾਸ਼ਿਤ ਲਾਭਪਾਤਰੀ ਸ਼੍ਰੇਣੀਆਂ, ਤਾਰੀਖਾਂ ਅਤੇ ਅਧਿਕਾਰਤ ਲਿੰਕਾਂ ਦੀ ਇੱਕ ਸਰੋਤ-ਆਧਾਰਿਤ ਜਵਾਬ ਵਿੱਚ ਤੁਲਨਾ ਕਰੋ। ਪ੍ਰਤੀ ਪੰਨਾ ਵੱਧ ਤੋਂ ਵੱਧ ਪੰਜ ਰਿਕਾਰਡਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰੋ ਅਤੇ ਲੋੜ ਪੈਣ 'ਤੇ ਜਾਰੀ ਰੱਖੋ। ਅਰਜ਼ੀ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਮੌਜੂਦਾ ਕਾਲ ਅਤੇ ਇਸਦੇ ਨਿਯਮਾਂ ਦੀ ਜਾਂਚ ਕਰੋ: ਸੂਚੀਬੱਧ ਰਿਕਾਰਡ ਪੁਰਾਣਾ ਜਾਂ ਸਿੱਧਾ ਅਵਾਰਡ ਹੋ ਸਕਦਾ ਹੈ। ਇਹ ਕਨੈਕਟਰ ਜਨਤਕ ਰਿਕਾਰਡ ਖੋਜਦਾ ਹੈ; ਇਹ ਅਰਜ਼ੀਆਂ ਜਮ੍ਹਾਂ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਨਾ ਹੀ ਫੰਡਿੰਗ ਦੀ ਗਰੰਟੀ ਦਿੰਦਾ ਹੈ।"
+          },
+          "pl-PL": {
+            "subtitle": "Granty i dotacje w Hiszpanii",
+            "description": "Znajdź możliwości finansowania publicznego w Hiszpanii (España) dla swojej firmy, stowarzyszenia lub projektu badawczego. Przeszukuj BDNS według tematu i porównuj zwrócone nabory, opublikowane kategorie beneficjentów, daty i oficjalne linki w jednej odpowiedzi opartej na źródłach. Przejrzyj do pięciu rekordów na stronę i kontynuuj w razie potrzeby. Przed złożeniem wniosku sprawdź aktualny nabór i jego zasady: wymieniony rekord może być historyczny lub dotyczyć przyznania bezpośredniego. Łącznik przeszukuje rejestry publiczne; nie składa wniosków ani nie gwarantuje finansowania."
+          },
+          "pt-BR": {
+            "subtitle": "Subsídios e bolsas na Espanha",
+            "description": "Encontre oportunidades de financiamento público na Espanha (España) para sua empresa, associação ou projeto de pesquisa. Pesquise no BDNS por tema e compare as chamadas retornadas, categorias de beneficiários publicadas, datas e links oficiais em uma resposta com fontes. Analise até cinco registros por página e continue quando útil. Verifique a chamada vigente e suas regras antes de se candidatar: um registro listado pode ser histórico ou uma concessão direta. O conector consulta registros públicos; não envia solicitações nem garante financiamento."
+          },
+          "pt-PT": {
+            "subtitle": "Apoios e subsídios em Espanha",
+            "description": "Encontre oportunidades de financiamento público em Espanha (España) para a sua empresa, associação ou projeto de investigação. Pesquise na BDNS por tema e compare os avisos devolvidos, categorias de beneficiários publicadas, datas e ligações oficiais numa resposta fundamentada em fontes. Analise até cinco registos por página e continue quando útil. Verifique o aviso atual e as respetivas regras antes de se candidatar: um registo listado pode ser histórico ou uma adjudicação direta. O conector consulta registos públicos; não submete candidaturas nem garante financiamento."
+          },
+          "ro-RO": {
+            "subtitle": "Granturi și subvenții Spania",
+            "description": "Găsește oportunități de finanțare publică în Spania (España) pentru afacerea, asociația sau proiectul tău de cercetare. Caută în BDNS după temă și compară apelurile returnate, categoriile de beneficiari publicate, datele și linkurile oficiale într-un singur răspuns bazat pe surse. Analizează până la cinci înregistrări pe pagină și continuă când este util. Verifică apelul curent și regulile acestuia înainte de a aplica: o înregistrare listată poate fi istorică sau o acordare directă. Conectorul consultă registre publice; nu depune cereri și nu garantează finanțarea."
+          },
+          "ru-RU": {
+            "subtitle": "Гранты и субсидии в Испании",
+            "description": "Находите возможности государственного финансирования в Испании (España) для бизнеса, ассоциаций и исследовательских проектов. Ищите в BDNS по теме и сравнивайте найденные конкурсы, опубликованные категории получателей, даты и официальные ссылки в одном ответе со ссылками на источники. Просматривайте до пяти записей на странице и продолжайте при необходимости. Перед подачей заявки проверьте актуальный конкурс и его правила: указанная запись может быть архивной или прямой субсидией. Коннектор выполняет поиск по публичным реестрам; он не подаёт заявки и не гарантирует получение финансирования."
+          },
+          "sk-SK": {
+            "subtitle": "Granty a dotácie v Španielsku",
+            "description": "Nájdite možnosti verejného financovania v Španielsku (España) pre svoje podnikanie, združenie alebo výskumný projekt. Vyhľadávajte v BDNS podľa témy a porovnajte vrátené výzvy, zverejnené kategórie prijímateľov, dátumy a oficiálne odkazy v jednej odpovedi podloženej zdrojmi. Skontrolujte až päť záznamov na stránku a podľa potreby pokračujte. Pred podaním žiadosti si overte aktuálnu výzvu a jej pravidlá: uvedený záznam môže byť historický alebo priame pridelenie. Konektor prehľadáva verejné záznamy; nepodáva žiadosti ani nezaručuje financovanie."
+          },
+          "sl-SI": {
+            "subtitle": "Nepovratna sredstva v Španiji",
+            "description": "Poiščite priložnosti za javno financiranje v Španiji (España) za svoje podjetje, združenje ali raziskovalni projekt. Iščite po BDNS po temi ter v enem odgovoru, podprtem z viri, primerjajte vrnjene razpise, objavljene kategorije upravičencev, datume in uradne povezave. Preglejte do pet zapisov na stran in po potrebi nadaljujte. Pred oddajo vloge preverite veljavni razpis in njegova pravila: naveden zapis je lahko zgodovinski ali neposredna dodelitev. Priključek išče po javnih evidencah; ne oddaja vlog in ne zagotavlja financiranja."
+          },
+          "so-SO": {
+            "subtitle": "Deeqaha & kaalmada Isbaanishka",
+            "description": "Ka hel fursadaha maalgelinta dadweynaha ee Isbaanishka (España) ganacsigaaga, ururkaaga ama mashruucaaga cilmi-baarista. Ka raadi BDNS mowduuc ahaan oo isbarbar dhig baaqyada soo noqday, qaybaha ka-faa'iideystayaasha ee la daabacay, taariikhaha iyo xiriiriyeyaasha rasmiga ah hal jawaab oo ilo leh. Dib u eeg ilaa shan diiwaan boggiiba oo sii wad marka ay waxtar leedahay. Hubi baaqa hadda jira iyo xeerarkiisa ka hor intaadan codsan: diiwaanka liiska ku jira wuxuu noqon karaa mid taariikhi ah ama abaalmarin toos ah. Xiriiriyuhu wuxuu baaraa diiwaannada dadweynaha; ma gudbiyo codsiyo mana dammaanad qaado maalgelin."
+          },
+          "sq-AL": {
+            "subtitle": "Grante & subvencione në Spanjë",
+            "description": "Gjeni mundësi financimi publik në Spanjë (España) për biznesin, shoqatën ose projektin tuaj kërkimor. Kërkoni në BDNS sipas temës dhe krahasoni thirrjet e kthyera, kategoritë e publikuara të përfituesve, datat dhe lidhjet zyrtare në një përgjigje të bazuar në burime. Shqyrtoni deri në pesë regjistrime për faqe dhe vazhdoni kur është e dobishme. Kontrolloni thirrjen aktuale dhe rregullat e saj përpara se të aplikoni: një regjistrim i listuar mund të jetë historik ose një dhënie e drejtpërdrejtë. Lidhësi kërkon në regjistrat publikë; nuk dorëzon aplikime dhe nuk garanton financim."
+          },
+          "sr-RS": {
+            "subtitle": "Грантови и субвенције Шпаније",
+            "description": "Пронађите могућности јавног финансирања у Шпанији (España) за ваше пословање, удружење или истраживачки пројекат. Претражите BDNS по теми и упоредите враћене позиве, објављене категорије корисника, датуме и званичне линкове у једном одговору поткрепљеном изворима. Прегледајте до пет записа по страници и наставите када је корисно. Пре пријаве проверите актуелни позив и његова правила: наведени запис може бити историјски или директна додела. Конектор претражује јавне регистре; не подноси пријаве нити гарантује финансирање."
+          },
+          "sv-SE": {
+            "subtitle": "Bidrag och stöd i Spanien",
+            "description": "Hitta offentliga finansieringsmöjligheter i Spanien (España) för ditt företag, din förening eller ditt forskningsprojekt. Sök i BDNS efter ämne och jämför de returnerade utlysningarna, publicerade mottagarkategorier, datum och officiella länkar i ett källbelagt svar. Granska upp till fem poster per sida och fortsätt vid behov. Kontrollera den aktuella utlysningen och dess regler innan du ansöker: en listad post kan vara historisk eller en direkttilldelning. Kopplingen söker i offentliga register; den skickar inte in ansökningar och garanterar inte finansiering."
+          },
+          "sw-TZ": {
+            "subtitle": "Ruzuku na misaada ya Uhispania",
+            "description": "Pata fursa za ufadhili wa umma nchini Uhispania (España) kwa biashara yako, chama chako au mradi wako wa utafiti. Tafuta katika BDNS kwa mada na ulinganishe miito iliyorudishwa, makundi ya wanufaika yaliyochapishwa, tarehe na viungo rasmi katika jibu moja lenye vyanzo. Kagua hadi rekodi tano kwa kila ukurasa na uendelee inapohitajika. Hakiki mwito wa sasa na kanuni zake kabla ya kuomba: rekodi iliyoorodheshwa inaweza kuwa ya kihistoria au ruzuku ya moja kwa moja. Kiunganishi hiki hutafuta katika kumbukumbu za umma; hakiwasilishi maombi wala hakihakikishi ufadhili."
+          },
+          "ta-IN": {
+            "subtitle": "ஸ்பெயின் மானியம் & உதவித்தொகை",
+            "description": "உங்கள் வணிகம், சங்கம் அல்லது ஆராய்ச்சித் திட்டத்திற்காக ஸ்பெயினில் (España) பொது நிதியுதவி வாய்ப்புகளைக் கண்டறியுங்கள். தலைப்பு வாரியாக BDNS இல் தேடி, கிடைத்த அழைப்புகள், வெளியிடப்பட்ட பயனாளி வகைகள், தேதிகள் மற்றும் அதிகாரப்பூர்வ இணைப்புகளை ஆதாரத்துடன் கூடிய ஒரே பதிலில் ஒப்பிடுங்கள். ஒரு பக்கத்திற்கு அதிகபட்சம் ஐந்து பதிவுகளை மதிப்பாய்வு செய்து தேவைப்படும்போது தொடருங்கள். விண்ணப்பிக்கும் முன் தற்போதைய அழைப்பையும் அதன் விதிகளையும் சரிபார்க்கவும்: பட்டியலிடப்பட்ட பதிவு பழையதாகவோ நேரடி ஒதுக்கீடாகவோ இருக்கலாம். இந்த இணைப்பி பொதுப் பதிவுகளில் மட்டுமே தேடும்; இது விண்ணப்பங்களைச் சமர்ப்பிக்காது அல்லது நிதியுதவிக்கு உத்தரவாதம் அளிக்காது."
+          },
+          "te-IN": {
+            "subtitle": "స్పెయిన్ గ్రాంట్లు & సబ్సిడీలు",
+            "description": "మీ వ్యాపారం, సంఘం లేదా పరిశోధనా ప్రాజెక్ట్ కోసం స్పెయిన్ (España) లో ప్రజా నిధుల అవకాశాలను కనుగొనండి. అంశం వారీగా BDNS లో శోధించి, లభించిన ప్రకటనలు, ప్రచురించిన లబ్ధిదారుల వర్గాలు, తేదీలు మరియు అధికారిక లింక్‌లను ఆధారాలతో కూడిన ఒకే సమాధానంలో పోల్చండి. ప్రతి పేజీకి గరిష్టంగా ఐదు రికార్డులను సమీక్షించి, అవసరమైనప్పుడు కొనసాగండి. దరఖాస్తు చేసే ముందు ప్రస్తుత ప్రకటన మరియు దాని నియమాలను తనిఖీ చేయండి: జాబితాలోని రికార్డు పాతది కావచ్చు లేదా నేరుగా కేటాయించినది కావచ్చు. ఈ కనెక్టర్ ప్రజా రికార్డులను మాత్రమే శోధిస్తుంది; ఇది దరఖాస్తులను సమర్పించదు లేదా నిధులకు హామీ ఇవ్వదు."
+          },
+          "th-TH": {
+            "subtitle": "ทุนและเงินอุดหนุนในสเปน",
+            "description": "ค้นหาโอกาสการสนับสนุนเงินทุนภาครัฐในสเปน (España) สำหรับธุรกิจ สมาคม หรือโครงการวิจัยของคุณ ค้นหา BDNS ตามหัวข้อและเปรียบเทียบประกาศที่พบ ประเภทผู้รับผลประโยชน์ที่เผยแพร่ วันที่ และลิงก์ทางการในคำตอบเดียวที่มีแหล่งอ้างอิง ตรวจสอบได้สูงสุด 5 รายการต่อหน้าและดูต่อได้ตามต้องการ ตรวจสอบประกาศปัจจุบันและหลักเกณฑ์ก่อนยื่นขอ: รายการที่แสดงอาจเป็นข้อมูลย้อนหลังหรือการให้ทุนโดยตรง ตัวเชื่อมต่อนี้ค้นหาเฉพาะบันทึกสาธารณะ ไม่ได้ยื่นคำขอหรือรับประกันการได้รับทุน"
+          },
+          "tl": {
+            "subtitle": "Grant at subsidiya sa Spain",
+            "description": "Maghanap ng mga oportunidad sa pampublikong pondo sa Spain (España) para sa iyong negosyo, samahan, o proyektong pananaliksik. Maghanap sa BDNS ayon sa paksa at paghambingin ang mga nakuha na panawagan, inilathalang kategorya ng benepisyaryo, mga petsa, at opisyal na link sa isang sagot na may mga sanggunian. Suriin ang hanggang limang rekord bawat pahina at magpatuloy kapag kapaki-pakinabang. Suriin ang kasalukuyang panawagan at mga panuntunan nito bago mag-apply: ang nakalistang rekord ay maaaring historikal o direktang paggawad. Naghahanap ang connector sa mga pampublikong rekord; hindi ito nagsusumite ng aplikasyon o nagbibigay ng garantiya ng pondo."
+          },
+          "tr-TR": {
+            "subtitle": "İspanya hibe ve destekleri",
+            "description": "İşletmeniz, derneğiniz veya araştırma projeniz için İspanya'da (España) kamu finansmanı fırsatlarını bulun. BDNS'de konuya göre arama yapın ve dönen çağrıları, yayımlanan yararlanıcı kategorilerini, tarihleri ve resmi bağlantıları kaynaklı tek bir yanıtta karşılaştırın. Sayfa başına en fazla beş kaydı inceleyin ve gerektiğinde devam edin. Başvurmadan önce güncel çağrıyı ve kurallarını kontrol edin: listelenen bir kayıt geçmişe dönük veya doğrudan hibe olabilir. Bağlayıcı yalnızca kamuya açık kayıtları arar; başvuru yapmaz ve finansman garantisi vermez."
+          },
+          "uk-UA": {
+            "subtitle": "Гранти та субсидії Іспанії",
+            "description": "Знаходьте можливості державного фінансування в Іспанії (España) для вашого бізнесу, асоціації чи дослідницького проєкту. Шукайте в BDNS за темою та порівнюйте отримані конкурси, опубліковані категорії отримувачів, дати й офіційні посилання в одній відповіді з посиланнями на джерела. Переглядайте до п'яти записів на сторінці та продовжуйте за потреби. Перед поданням заявки перевірте актуальний конкурс і його правила: наведений запис може бути архівним або прямим наданням. Конектор здійснює пошук у публічних реєстрах; він не подає заявок і не гарантує фінансування."
+          },
+          "ur": {
+            "subtitle": "اسپین میں گرانٹس اور سبسڈی",
+            "description": "اپنے کاروبار، انجمن یا تحقیقی منصوبے کے لیے اسپین (España) میں عوامی فنڈنگ کے مواقع تلاش کریں۔ موضوع کے لحاظ سے BDNS میں تلاش کریں اور موصول ہونے والی کالز، شائع شدہ مستفید کنندگان کی اقسام، تاریخیں اور سرکاری لنکس کا ایک مستند جواب میں موازنہ کریں۔ فی صفحہ پانچ تک ریکارڈز کا جائزہ لیں اور مفید ہونے پر جاری رکھیں۔ درخواست دینے سے پہلے موجودہ کال اور اس کے قواعد کی تصدیق کریں: درج شدہ ریکارڈ تاریخی یا براہِ راست ایوارڈ ہو سکتا ہے۔ یہ کنیکٹر صرف عوامی ریکارڈز تلاش کرتا ہے؛ یہ درخواستیں جمع نہیں کراتا اور نہ ہی فنڈنگ کی ضمانت دیتا ہے۔"
+          },
+          "vi-VN": {
+            "subtitle": "Tài trợ và trợ cấp Tây Ban Nha",
+            "description": "Tìm kiếm cơ hội tài trợ công tại Tây Ban Nha (España) cho doanh nghiệp, hiệp hội hoặc dự án nghiên cứu của bạn. Tra cứu BDNS theo chủ đề và so sánh các đợt kêu gọi trả về, nhóm đối tượng thụ hưởng đã công bố, thời hạn và liên kết chính thức trong một câu trả lời có dẫn nguồn. Xem tối đa năm hồ sơ mỗi trang và tiếp tục khi cần thiết. Hãy kiểm tra đợt kêu gọi hiện hành cùng các quy định trước khi nộp đơn: một hồ sơ được liệt kê có thể là hồ sơ cũ hoặc cấp trực tiếp. Trình kết nối chỉ tra cứu hồ sơ công khai; không nộp đơn hay đảm bảo được cấp vốn."
+          },
+          "zh-CN": {
+            "subtitle": "西班牙公共资助与补贴",
+            "description": "为您的企业、协会或研究项目查找西班牙（España）的公共资助机会。按主题检索 BDNS，并在一条附有来源依据的回复中对比返回的征集公告、已公布的受益方类别、日期及官方链接。每页最多查看五条记录，并可按需继续翻页。申请前请核对现行公告及其规则：所列记录可能是历史项目或直接资助。该连接器仅检索公开记录，不负责提交申请，也不保证获得资助。"
+          },
+          "zh-HK": {
+            "subtitle": "西班牙資助與補貼查詢",
+            "description": "為您的企業、協會或研究項目搜尋西班牙（España）的公共資助機會。按主題檢索 BDNS，並在附有來源依據的單一回覆中比較所得的資助計劃、已公布的受惠機構類別、日期及官方連結。每頁最多檢視五筆紀錄，並可按需要繼續查看。申請前請核實現行計劃及相關規則：列出的紀錄可能屬過往項目或直接撥款。此連接器僅查閱公開紀錄，不會代交申請，亦不保證獲得資助。"
+          },
+          "zh-TW": {
+            "subtitle": "西班牙補助與公共資金",
+            "description": "為您的企業、協會或研究專案尋找西班牙（España）的公共資金機會。依主題搜尋 BDNS，並在單一附有來源依據的回覆中比較回傳的徵件公告、已公布的受補助對象類別、日期與官方連結。每頁最多檢視五筆紀錄，並可視需要繼續瀏覽。申請前請確認現行公告與相關規定：列出的紀錄可能是歷史案件或直接補助。此連接器僅查詢公開紀錄；不會代為提交申請，亦不保證獲得補助。"
           }
         }
       }
@@ -109,7 +357,7 @@
   ],
   "license": "MIT",
   "name": "ayudas-espana",
-  "version": "0.6.6",
+  "version": "0.6.7",
   "homepage": "https://aiplugins.megawebs.com/plugins/ayudas-espana",
   "repository": "https://github.com/samihalawa/ayudas-espana"
 }

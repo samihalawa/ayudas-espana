@@ -1,7 +1,7 @@
 {
   "author": {
     "email": "sami@samihalawa.com",
-    "name": "Sami Halawa"
+    "name": "Agents AI Ltd."
   },
   "description": "Find grants, subsidies and public funding in Spain (ayudas y subvenciones de España). Search BDNS by topic and compare published beneficiaries, deadlines and official links.",
   "interface": {
@@ -13,7 +13,7 @@
       "Find grants in Spain for research projects and link the official calls.",
       "Busca subvenciones para autónomos en BDNS y explica qué requisitos debo comprobar."
     ],
-    "developerName": "Sami Halawa",
+    "developerName": "Agents AI Ltd.",
     "displayName": "Spain Grants & Subsidies",
     "logo": "./assets/logo.png",
     "longDescription": "Find public funding opportunities in Spain (España) for your business, association or research project. Search BDNS by topic and compare the returned calls, published beneficiary categories, dates and original links in one sourced answer. Review up to five records per page and continue when useful. Check the current call and its rules before applying: a listed record can be historical or a direct award. The connector searches public records; it does not submit applications or guarantee funding.",
@@ -38,7 +38,7 @@
   "license": "MIT",
   "name": "ayudas-espana",
   "skills": "./skills",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "homepage": "https://aiplugins.megawebs.com/plugins/ayudas-espana",
   "extensions": {
     "com.openai": {

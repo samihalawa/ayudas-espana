@@ -1,19 +1,19 @@
 {
   "name": "ayudas-espana",
   "owner": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "sami@samihalawa.com"
   },
   "metadata": {
     "description": "Find grants, subsidies and public funding in Spain (ayudas y subvenciones de España). Search BDNS by topic and compare published beneficiaries, deadlines and official links.",
-    "version": "0.6.6"
+    "version": "0.6.8"
   },
   "plugins": [
     {
       "name": "ayudas-espana",
       "source": "./",
       "description": "Find grants, subsidies and public funding in Spain (ayudas y subvenciones de España). Search BDNS by topic and compare published beneficiaries, deadlines and official links.",
-      "version": "0.6.6"
+      "version": "0.6.8"
     }
   ]
 }
